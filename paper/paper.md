@@ -2,9 +2,9 @@
 
 **Karthika — AI Sweden master's thesis selection task**
 
-Code: https://github.com/karthika000/swedish-grammaticality ·
-Model: `veeravanenikarthika/swedish-grammaticality-modernbert-base` ·
-Data: `veeravanenikarthika/swedish-grammaticality-data`
+Code: <https://github.com/karthika000/swedish-grammaticality> ·
+Model: [veeravanenikarthika/swedish-grammaticality-modernbert-base](https://huggingface.co/veeravanenikarthika/swedish-grammaticality-modernbert-base) ·
+Data: [veeravanenikarthika/swedish-grammaticality-data](https://huggingface.co/datasets/veeravanenikarthika/swedish-grammaticality-data)
 
 ## 1. Approach
 
@@ -103,7 +103,15 @@ was timed on a laptop CPU, so the speed numbers are not directly comparable.
 
 ## References
 
-- Warner et al. (2024). *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder.* arXiv:2412.13663.
-- Volodina et al. (2021). *DaLAJ – a dataset for linguistic acceptability judgments for Swedish.* NLP4CALL.
-- Berdičevskis et al. (2023). *Superlim: A Swedish Language Understanding Evaluation Benchmark.* EMNLP.
-- Honnibal et al. (2020). *spaCy: Industrial-strength Natural Language Processing in Python.*
+1. Warner, B. et al. (2024). *Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference* (ModernBERT). arXiv:2412.13663. <https://arxiv.org/abs/2412.13663>
+2. Volodina, E., Mohammed, Y. A., Klezl, J. (2021). *DaLAJ – a dataset for linguistic acceptability judgments for Swedish.* Proceedings of the 10th Workshop on NLP for Computer Assisted Language Learning (NLP4CALL), pp. 28–37. <https://aclanthology.org/2021.nlp4call-1.3/>
+3. Berdicevskis, A. et al. (2023). *Superlim: A Swedish Language Understanding Evaluation Benchmark.* EMNLP 2023, pp. 8137–8153. <https://doi.org/10.18653/v1/2023.emnlp-main.506>
+4. Honnibal, M., Montani, I., Van Landeghem, S., Boyd, A. (2020). *spaCy: Industrial-strength Natural Language Processing in Python.* <https://doi.org/10.5281/zenodo.1212303>
+
+**Resources used**
+
+- Base model: AI-Sweden-Models/ModernBERT-base — <https://huggingface.co/AI-Sweden-Models/ModernBERT-base>
+- DaLAJ-GED-SuperLim 2.0 data — <https://huggingface.co/datasets/sbx/superlim-2>
+- Swedish Wikipedia dump (20231101.sv) — <https://huggingface.co/datasets/wikimedia/wikipedia>
+- spaCy Swedish pipeline sv_core_news_sm — <https://spacy.io/models/sv>
+- Task starter code and data — <https://github.com/nicher92/swedish_correctness_classifier>
