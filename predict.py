@@ -16,7 +16,7 @@ import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
 # Set this to your published model. GRAMMAR_SCORER_MODEL overrides it (e.g. a local folder).
-DEFAULT_MODEL = os.environ.get("GRAMMAR_SCORER_MODEL", "YOUR_HF_USERNAME/swedish-grammaticality-modernbert-base")
+DEFAULT_MODEL = os.environ.get("GRAMMAR_SCORER_MODEL", "veeravanenikarthika/swedish-grammaticality-modernbert-base")
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 

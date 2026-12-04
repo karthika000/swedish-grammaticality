@@ -73,7 +73,7 @@ def main() -> None:
     p.add_argument("--model-name", default="swedish-grammaticality-modernbert-base")
     p.add_argument("--dataset-name", default="swedish-grammaticality-data")
     p.add_argument("--base-model", default="AI-Sweden-Models/ModernBERT-base")
-    p.add_argument("--github", default="https://github.com/YOUR_GITHUB/swedish-grammaticality")
+    p.add_argument("--github", default="https://github.com/karthika000/swedish-grammaticality")
     args = p.parse_args()
 
     api = HfApi()

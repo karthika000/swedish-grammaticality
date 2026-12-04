@@ -2,9 +2,9 @@
 
 **Karthika — AI Sweden master's thesis selection task**
 
-Code: `https://github.com/YOUR_GITHUB/swedish-grammaticality` ·
-Model: `YOUR_HF_USERNAME/swedish-grammaticality-modernbert-base` ·
-Data: `YOUR_HF_USERNAME/swedish-grammaticality-data`
+Code: `https://github.com/karthika000/swedish-grammaticality` ·
+Model: `veeravanenikarthika/swedish-grammaticality-modernbert-base` ·
+Data: `veeravanenikarthika/swedish-grammaticality-data`
 
 ## 1. Approach
 
