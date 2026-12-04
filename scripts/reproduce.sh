@@ -5,6 +5,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 pip install -r requirements-train.txt
-python scripts/build_dataset.py --n-wiki 40000 --out data/built --workers 4 --seed 13
-python scripts/train.py --data data/built --out models/scorer --seed 13
+python scripts/build_dataset.py --n-wiki 5000 --out data/built --workers 2 --seed 13
+python scripts/train.py --data data/built --out models/scorer --epochs 1 --seed 13
 GRAMMAR_SCORER_MODEL=models/scorer python evaluate.py
