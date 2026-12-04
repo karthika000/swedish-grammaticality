@@ -58,6 +58,6 @@ Starter test set (`python evaluate.py`), see the paper for details:
 | Model | Spearman | ROC-AUC | Samples/min | Hardware |
 |---|---|---|---|---|
 | Starter baseline (ModernBERT-large + SVR) | 0.528 | 0.783 | 714 | laptop CPU |
-| This model | TODO | TODO | TODO | TODO |
+| This model (fine-tuned ModernBERT-base) | 0.825 | 0.953 | 934 | Kaggle T4 GPU |
 
 `evaluate.py` and `data/` come from the task's starter repository.
